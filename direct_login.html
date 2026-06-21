@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Bachat - Direct Login</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Arial, sans-serif; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0;
+        }
+        .login-box {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            width: 100%;
+            max-width: 400px;
+        }
+        h2 { text-align: center; margin-bottom: 30px; color: #333; }
+        .btn {
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .btn-admin {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        .btn-admin:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+        .btn-member {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+        }
+        .btn-member:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(245, 87, 108, 0.4);
+        }
+        .info {
+            margin-top: 30px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            font-size: 14px;
+            color: #666;
+        }
+        .info strong { color: #333; }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>🔐 E-Bachat Login</h2>
+        
+        <form action="login_now.php" method="POST">
+            <input type="hidden" name="user" value="admin">
+            <button type="submit" class="btn btn-admin">
+                👤 Login as Admin
+            </button>
+        </form>
+        
+        <form action="login_now.php" method="POST">
+            <input type="hidden" name="user" value="sakshi">
+            <button type="submit" class="btn btn-member">
+                👥 Login as Member
+            </button>
+        </form>
+        
+        <div class="info">
+            <strong>One-click login:</strong><br>
+            • Admin → User Panel access<br>
+            • Member → Dashboard access
+        </div>
+    </div>
+</body>
+</html>
